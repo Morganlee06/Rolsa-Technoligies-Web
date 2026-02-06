@@ -1,0 +1,161 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Rolsa_Technologies
+build_property.RootNamespace = Rolsa_Technologies
+build_property.ProjectDir = C:\Users\Morgan Lee\Downloads\Rolsa Technologies Day 9\Rolsa Technologies\Rolsa Technologies\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Morgan Lee\Downloads\Rolsa Technologies Day 9\Rolsa Technologies\Rolsa Technologies
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Areas/Identity/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/CarbonFootprintCalculators/Calculate.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FyYm9uRm9vdHByaW50Q2FsY3VsYXRvcnNcQ2FsY3VsYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/CarbonFootprintCalculators/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FyYm9uRm9vdHByaW50Q2FsY3VsYXRvcnNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/CarbonFootprintCalculators/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FyYm9uRm9vdHByaW50Q2FsY3VsYXRvcnNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/CarbonFootprintCalculators/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FyYm9uRm9vdHByaW50Q2FsY3VsYXRvcnNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/CarbonFootprintCalculators/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FyYm9uRm9vdHByaW50Q2FsY3VsYXRvcnNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/CarbonFootprintCalculators/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FyYm9uRm9vdHByaW50Q2FsY3VsYXRvcnNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/ConsultationRequests/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29uc3VsdGF0aW9uUmVxdWVzdHNcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/ConsultationRequests/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29uc3VsdGF0aW9uUmVxdWVzdHNcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/ConsultationRequests/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29uc3VsdGF0aW9uUmVxdWVzdHNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/ConsultationRequests/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29uc3VsdGF0aW9uUmVxdWVzdHNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/ConsultationRequests/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29uc3VsdGF0aW9uUmVxdWVzdHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/EnergyUsageTrackers/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW5lcmd5VXNhZ2VUcmFja2Vyc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/EnergyUsageTrackers/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW5lcmd5VXNhZ2VUcmFja2Vyc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/EnergyUsageTrackers/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW5lcmd5VXNhZ2VUcmFja2Vyc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/EnergyUsageTrackers/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW5lcmd5VXNhZ2VUcmFja2Vyc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/EnergyUsageTrackers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRW5lcmd5VXNhZ2VUcmFja2Vyc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Home/Accessibilty.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBY2Nlc3NpYmlsdHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Information/GreenEnergy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5mb3JtYXRpb25cR3JlZW5FbmVyZ3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Information/ReduceFootprint.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5mb3JtYXRpb25cUmVkdWNlRm9vdHByaW50LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/InstallationsRequests/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5zdGFsbGF0aW9uc1JlcXVlc3RzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/InstallationsRequests/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5zdGFsbGF0aW9uc1JlcXVlc3RzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/InstallationsRequests/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5zdGFsbGF0aW9uc1JlcXVlc3RzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/InstallationsRequests/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5zdGFsbGF0aW9uc1JlcXVlc3RzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/InstallationsRequests/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSW5zdGFsbGF0aW9uc1JlcXVlc3RzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Morgan Lee/Downloads/Rolsa Technologies Day 9/Rolsa Technologies/Rolsa Technologies/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-q6vhjf6ww7

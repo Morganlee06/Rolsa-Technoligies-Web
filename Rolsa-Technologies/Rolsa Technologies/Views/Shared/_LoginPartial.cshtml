@@ -1,0 +1,30 @@
+﻿@using Microsoft.AspNetCore.Identity
+@inject SignInManager<IdentityUser> SignInManager 
+@inject UserManager<IdentityUser> UserManager 
+
+
+<ul class="navbar-nav"> <!-- Unordered list for navigation items -->
+
+@if (SignInManager.IsSignedIn(User)) // Checks if the user is signed in
+{
+    <li class="nav-item"> <!-- List item for logged in user -->
+        <a class="nav-link text-light" asp-area="Identity" asp-page="/Account/Manage/Index" title="Manage">
+            Hello @User.Identity?.Name! <!-- Displays the logged-in user's name -->
+        </a>
+    </li>
+    <li class="nav-item"> <!-- List item for logout button -->
+        <form class="form-inline" asp-area="Identity" asp-page="/Account/Logout" asp-route-returnUrl="@Url.Action("Index", "Home", new { area = "" })">
+            <button type="submit" class="nav-link btn btn-link text-light">Logout</button> <!-- Logout button -->
+        </form>
+    </li>
+}
+else // If user is not logged in
+{
+    <li class="nav-item"> <!-- List item for register link -->
+        <a class="nav-link text-light" asp-area="Identity" asp-page="/Account/Register">Register</a> <!-- Link to register page -->
+    </li>
+    <li class="nav-item"> <!-- List item for login link -->
+        <a class="nav-link text-light" asp-area="Identity" asp-page="/Account/Login">Login</a> <!-- Link to login page -->
+    </li>
+}
+</ul>

@@ -1,0 +1,25 @@
+﻿
+.accessibility-container {
+    max-width: 1000px; /* Sets the maximum width of the container */
+    margin: 100px auto; /* Centers the container horizontally, adds 100px space at the top and bottom */
+    padding: 40px 20px; /* Adds 40px padding to the top and bottom, 20px to the left and right */
+    background-color: white; /* Sets the background color to white */
+    border-radius: 12px; /* Rounds the corners of the container */
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1); /* Applies a soft shadow for depth */
+}
+
+
+.accessibility-content h1 {
+    font-size: 2.2rem; /* Sets the size of the heading */
+    font-family: 'Montserrat', sans-serif; /* Uses Montserrat font */
+    font-weight: 700; /* Makes the heading bold */
+    margin-bottom: 20px; /* Adds space below the heading */
+    color: #222; /* Dark gray color for the text */
+}
+
+.accessibility-content p {
+    font-size: 1.1rem; /* Sets the paragraph text size */
+    line-height: 1.7; /* Increases spacing between lines */
+    color: #333; /* Slightly lighter dark gray for text */
+    font-family: 'Open Sans', sans-serif; /* Uses Open Sans font */
+}

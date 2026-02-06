@@ -1,0 +1,385 @@
+﻿body {
+    margin: 0; /* Removes default body margin */
+    font-family: 'Open Sans', sans-serif; /* Sets main font for the page */
+}
+
+/* Hero Section */
+.hero {
+    width: 100vw; /* Full viewport width */
+    height: 100vh; /* Full viewport height */
+    display: flex; /* Enables flexbox layout */
+    flex-direction: column; /* Stacks children vertically */
+    justify-content: center; /* Centers content vertically */
+    align-items: center; /* Centers content horizontally */
+    text-align: center; /* Centers text inside */
+    padding: 0 20px; /* Horizontal padding */
+    margin-left: calc(-50vw + 50%); /* Cancels ASP.NET container offset */
+}
+
+    .hero h1 {
+        font-size: 2.5rem; /* Large heading */
+        font-family: 'Montserrat', sans-serif; /* Custom font for heading */
+        font-weight: 700; /* Bold text */
+        margin-bottom: 20px; /* Space below the heading */
+    }
+
+    .hero p {
+        font-size: 1.2rem; /* Medium font size */
+        max-width: 600px; /* Max width for better readability */
+        margin-bottom: 20px; /* Space below the paragraph */
+    }
+
+/* Button Style */
+.button-style {
+    background-color: #2E7D32; /* Green background */
+    color: white; /* White text */
+    font-family: inherit; /* Inherit font from parent */
+    font-size: 17px; /* Standard size */
+    font-weight: 500; /* Medium-bold */
+    border: none; /* No border */
+    border-radius: 6px; /* Rounded corners */
+    padding: 0.7em 2em; /* Padding inside the button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: transform 0.2s ease, background-color 0.2s ease; /* Smooth animation */
+    display: inline-block; /* Allows for block-level behavior inline */
+    text-decoration: none; /* Removes underline from links */
+}
+
+    .button-style:hover {
+        transform: scale(1.05); /* Slightly enlarge on hover */
+        background-color: #256327; /* Darker green on hover */
+    }
+
+
+/* Table Section */
+.table-container {
+    max-width: 90%; /* Sets max width of the table */
+    margin: 40px auto; /* Adds 40px of margin to the top and bootom and centers the table horizontally */
+    padding: 30px; /* Adds padding */
+    border: 1px solid #ccc; /* Adds a solid border */
+    border-radius: 8px; /* Rounds the corners of the table */
+    background-color: #fff; /* Sets background color to white */
+    overflow-x: auto; /* Allows horizontal scrolling */
+}
+
+    .table-container h2 {
+        text-align: left; /* Aligns text left */
+        font-weight: bold; /* Sets font to bold */
+        color: #333; /* Sets text color */
+        margin-bottom: 20px; /* Adds a margin of 20px */
+        font-family: 'Montserrat', sans-serif; /* Sets the font */
+    }
+
+    .table-container table {
+        width: 100%; /* Makes the table fill its container */
+        border-collapse: collapse; /* Collaps table borders into a single border */
+        min-width: 600px; /* Stops table form getting smaller than 600px */
+        color: #000; /* Sets color */
+    }
+
+    .table-container th,
+    .table-container td {
+        padding: 12px 15px; /* Adds padding to the table */
+        text-align: left; /* Aligns text left */
+        border-bottom: 1px solid #ccc; /* Adds a border to to the table  */
+        vertical-align: top; /* Aligns content with the top of the cell */
+    }
+
+        .table-container td:last-child {
+            white-space: nowrap; /* Stops the text in the last collum wrapping */
+        }
+
+/* Timeline Section */
+.timeline-wrapper {
+    width: 100vw; /* Makes the wrapper span the full viewport width */
+    margin-left: calc(-50vw + 50%); /* Centers the full-width container */
+    background-color: #2E7D32; /* Sets background to green */
+}
+
+.timeline {
+    position: relative; /* Enables positioning of children */
+    max-width: 1200px; /* Sets maximum width of the timeline */
+    margin: 100px auto; /* Centers the timeline and adds spacing */
+    background-color: transparent; /* Makes background transparent */
+    padding: 60px 0; /* Adds vertical padding */
+}
+
+    .timeline h2 {
+        color: white; /* Sets heading text color to white */
+        text-align: center; /* Centers the heading */
+        font-family: 'Montserrat', sans-serif; /* Sets font to Montserrat */
+        font-size: 2.3rem; /* Sets font size */
+        margin-bottom: 60px; /* Adds spacing below heading */
+    }
+
+.timeline_container {
+    padding: 10px 50px; /* Adds padding inside each container */
+    position: relative; /* Allows positioning of content and icons */
+    width: 50%; /* Makes each container half the timeline width */
+    animation: movedown 1s linear forwards; /* Adds animation on scroll */
+    opacity: 0; /* Initially hides containers */
+}
+
+/* Keyframe Animation for Drop Down Effect */
+@keyframes movedown {
+    0% {
+        opacity: 1; /* Starts visible */
+        transform: translateY(-30px); /* Starts higher up */
+    }
+
+    100% {
+        opacity: 1; /* Ends visible */
+        transform: translateY(0px); /* Ends at original position */
+    }
+}
+
+/* Animation Delays for Staggered Timeline Reveal */
+.timeline_container:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.timeline_container:nth-child(2) {
+    animation-delay: 1s;
+}
+
+.timeline_container:nth-child(3) {
+    animation-delay: 2s;
+}
+
+.timeline_container:nth-child(4) {
+    animation-delay: 3s;
+}
+
+.timeline_container:nth-child(5) {
+    animation-delay: 4s;
+}
+
+.timeline_container:nth-child(6) {
+    animation-delay: 5s;
+}
+
+/* Alternate Container Alignment Left and Right */
+.timeline_container:nth-child(even) {
+    left: 50%; /* Positions even containers on the right */
+}
+
+.timeline_container:nth-child(odd) {
+    left: 0; /* Positions odd containers on the left */
+}
+
+/* Icon Styling for Timeline Points */
+.timeline_container img {
+    position: absolute; /* Positions icons relative to containers */
+    width: 40px; /* Sets icon size */
+    top: 32px; /* Positions vertically inside the timeline bar */
+    z-index: 10; /* Puts icons above all elements */
+}
+
+.timeline_container:nth-child(even) img {
+    left: -20px; /* Positions icon to the left of right containers */
+}
+
+.timeline_container:nth-child(odd) img {
+    right: -20px; /* Positions icon to the right of left containers */
+}
+
+/* Text Box Styling */
+.text-box {
+    padding: 20px 30px; /* Adds padding inside the box */
+    background-color: #fff; /* Sets background to white */
+    border-radius: 6px; /* Rounds corners */
+    font-size: 15px; /* Sets font size */
+    color: #333; /* Sets text color */
+}
+
+/* Timeline Center Line */
+.timeline::after {
+    content: ''; /* Generates line element */
+    position: absolute; /* Positions the line absolutely */
+    width: 6px; /* Sets line thickness */
+    height: 100%; /* Makes it span full height */
+    background: white; /* Sets line color */
+    top: 0; /* Starts from top */
+    left: 50%; /* Centers horizontally */
+    margin-left: -3px; /* Offsets to align perfectly */
+    z-index: -1; /* Puts behind other elements */
+    animation: moveline 6s linear forwards; /* Animates drawing the line */
+}
+
+/* Line Animation from Top to Bottom */
+@keyframes moveline {
+    0% {
+        height: 0; /* Starts at zero height */
+    }
+
+    100% {
+        height: 100%; /* Grows to full height */
+    }
+}
+
+
+/* Why Book Section */
+.why-book {
+    padding: 60px 20px; /* Adds 60px top/bottom and 20px left/right padding */
+    text-align: center; /* Centers text horizontally */
+}
+
+    .why-book h2 {
+        font-family: 'Montserrat', sans-serif; /* Sets heading font to Montserrat */
+        font-size: 2.2rem; /* Sets font size to 2.2 rem */
+        margin-bottom: 40px; /* Adds 40px spacing below the heading */
+    }
+
+/* Card Container */
+.card-wrapper {
+    display: flex; /* Enables flexbox layout */
+    flex-wrap: wrap; /* Allows cards to wrap to the next line */
+    justify-content: center; /* Centers cards horizontally */
+    align-items: stretch; /* Makes all cards equal height */
+    gap: 30px; /* Adds 30px gap between cards */
+    margin-top: 30px; /* Adds 30px spacing above the wrapper */
+}
+
+/* Card Box Styling */
+.card {
+    position: relative; /* Allows absolute children inside */
+    display: flex; /* Enables flexbox layout */
+    align-items: center; /* Centers content vertically */
+    justify-content: center; /* Centers content horizontally */
+    margin: 30px; /* Adds spacing around the card */
+    width: 320px; /* Sets card width */
+    height: 100%; /* Makes height flexible */
+    border-radius: 24px; /* Rounds the corners */
+    line-height: 1.6; /* Sets line height */
+    transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1); /* Smooth transition */
+    background: transparent; /* Transparent background */
+    box-shadow: none; /* Removes shadow */
+    border: none; /* Removes border */
+}
+
+/* Inner Card Content Styling */
+.card-content {
+    display: flex; /* Enables flexbox layout */
+    flex-direction: column; /* Stacks items vertically */
+    align-items: flex-start; /* Aligns content to the left */
+    text-align: left; /* Left aligns text */
+    gap: 24px; /* Adds 24px spacing between items */
+    padding: 36px; /* Adds 36px padding inside */
+    border-radius: 22px; /* Rounds the inner card edges */
+    color: #ffffff; /* Sets text color to white */
+    background: #2E7D32; /* Sets background to green */
+    transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1); /* Adds smooth transitions */
+    position: relative; /* Enables layering of pseudo-elements */
+}
+
+    /* Card Background Layers */
+    .card-content::before,
+    .card-content::after {
+        position: absolute; /* Positions elements over card */
+        content: ""; /* Generates an empty box */
+        transform: translate(-50%); /* Horizontally centers the layer */
+        border-radius: inherit; /* Inherits the border radius from parent */
+        transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1); /* Smooth transition */
+    }
+
+    .card-content::before {
+        top: -4%; /* Slightly above the card */
+        left: 50%; /* Centers horizontally */
+        width: 90%; /* 90% width of parent */
+        height: 90%; /* 90% height of parent */
+        background: #2E7D32; /* Sets green background */
+        opacity: 0.5; /* Semi-transparent */
+        z-index: -1; /* Sends it behind content */
+        transform-origin: bottom; /* Sets transform origin */
+    }
+
+    .card-content::after {
+        top: -8%; /* Further above the card */
+        left: 50%; /* Centers horizontally */
+        width: 80%; /* Smaller width */
+        height: 80%; /* Smaller height */
+        background: #2E7D32; /* Sets green background */
+        opacity: 0.25; /* More transparent */
+        z-index: -2; /* Sends it further behind */
+        transform-origin: bottom; /* Sets transform origin */
+    }
+
+    /* Icon Styling Inside Card */
+    .card-content svg {
+        width: 48px; /* Sets icon width */
+        height: 48px; /* Sets icon height */
+    }
+
+    /* Paragraph Styling Inside Card */
+    .card-content .para {
+        z-index: 1; /* Ensures text is above background layers */
+        font-size: 18px; /* Sets font size */
+    }
+
+/* Hover Animation */
+.card:hover {
+    transform: translateY(-16px); /* Moves card up slightly on hover */
+}
+
+    /* Hover Effects for Background Layers */
+    .card:hover .card-content::before {
+        rotate: -8deg; /* Rotates background layer */
+        top: 0; /* Aligns to top */
+        width: 100%; /* Expands width */
+        height: 100%; /* Expands height */
+    }
+
+    .card:hover .card-content::after {
+        rotate: 8deg; /* Opposite rotation */
+        top: 0; /* Aligns to top */
+        width: 100%; /* Expands width */
+        height: 100%; /* Expands height */
+    }
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .timeline {
+        margin: 100px auto; /* Keeps spacing around the timeline */
+    }
+
+        .timeline::after {
+            left: 31px; /* Moves center line to the left */
+        }
+
+    .timeline_container {
+        width: 100%; /* Makes containers full width */
+        padding-left: 80px; /* Adds space on the left */
+        padding-right: 25px; /* Adds space on the right */
+        left: 0 !important; /* Forces containers to the left side */
+    }
+
+    .text-box {
+        font-size: 13px; /* Shrinks text size */
+    }
+
+        .text-box small {
+            margin-bottom: 10px; /* Adds spacing under small text */
+        }
+
+    .timeline_container img {
+        left: 10px !important; /* Repositions icons */
+        right: auto; /* Cancels right side */
+    }
+
+    .card-wrapper {
+        flex-direction: column; /* Stacks cards vertically */
+        align-items: center; /* Centers the cards */
+    }
+
+    .table-container table {
+        font-size: 14px; /* Shrinks table text */
+    }
+
+    .table-container th,
+    .table-container td {
+        padding: 10px; /* Reduces table padding */
+    }
+}
+
+
+

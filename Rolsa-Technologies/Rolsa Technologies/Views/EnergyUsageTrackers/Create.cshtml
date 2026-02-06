@@ -1,0 +1,39 @@
+﻿@model Rolsa_Technologies.Models.EnergyUsageTracker
+
+@{
+    ViewData["Title"] = "Log Energy Usage"; // Title of the page
+}
+
+<link rel="stylesheet" href="~/css/formstyle.css" asp-append-version="true" /> <!-- Link to CSS file -->
+
+<div class="consultation-create-form">
+    <!-- Container for the form -->
+    <h1>Log Energy Usage</h1> <!-- Page heading -->
+
+    <form asp-action="Create">
+        <!-- Form to log usage -->
+        <div class="form-group">
+            <!-- Electricity usage field -->
+            <label asp-for="ElectricityUsage"></label> <!-- Field name -->
+            <input asp-for="ElectricityUsage" class="form-control" placeholder="Electricity Usage (kWh)" /> <!-- Field value -->
+            <span asp-validation-for="ElectricityUsage" class="text-danger"></span> <!-- Error message -->
+        </div>
+
+        <div class="form-group">
+            <!-- Gas usage field -->
+            <label asp-for="GasUsage"></label> <!-- Field name -->
+            <input asp-for="GasUsage" class="form-control" placeholder="Gas Usage (Therms)" /> <!-- Field value -->
+            <span asp-validation-for="GasUsage" class="text-danger"></span> <!-- Error message -->
+        </div>
+
+        <div class="form-group">
+            <!-- Date recorded field -->
+            <label asp-for="DateRecorded"></label> <!-- Field name -->
+            <input asp-for="DateRecorded" class="form-control" type="datetime-local" /> <!-- Field value -->
+            <span asp-validation-for="DateRecorded" class="text-danger"></span> <!-- Error message -->
+        </div>
+
+        <button type="submit" class="button-style">Save</button> <!-- Submit button -->
+        <a asp-action="Index" class="back-link">Go Back</a> <!-- Link to go back -->
+    </form>
+</div>

@@ -1,0 +1,229 @@
+﻿<!DOCTYPE html>
+ <!-- Declares this is an HTML5 document -->
+<html lang="en">
+ <!-- Sets the language of the document to English -->
+
+<head>
+    <meta charset="utf-8" /> <!-- Sets character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Makes the website responsive -->
+    <title>@ViewData["Title"] - Rolsa_Technologies</title> <!-- Sets the title of the page -->
+
+    <script type="importmap"></script> <!-- Placeholder for import maps -->
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" /> <!-- Links Bootstrap CSS -->
+    <link rel="stylesheet" href="~/css/site.css" /> <!-- Links main site CSS -->
+    <link rel="stylesheet" href="~/Rolsa_Technologies.styles.css" asp-append-version="true" /> <!-- Links Razor-generated styles -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet"> <!-- Links Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /> <!-- Links Font Awesome for icons -->
+</head>
+
+<body>
+    <header>
+        <!-- Page header -->
+        <nav class="navbar navbar-expand-sm custom-navbar border-bottom navbar-light box-shadow mb-3">
+            <!-- Navigation bar -->
+
+            <div class="container-fluid">
+                <!-- Container for navbar content -->
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                    <img src="~/Img/RolsaTechLogo.png" alt="Logo" class="logo" /> <!-- Logo image that links to homepage -->
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span> <!-- Toggle icon for small screens -->
+                </button>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <!-- Collapsible nav menu -->
+                    <ul class="navbar-nav flex-grow-1">
+                        <!-- Navigation links list -->
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-area="" asp-controller="Home" asp-action="Index">Home</a> <!-- Link to homepage -->
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-area="" asp-controller="ConsultationRequests" asp-action="Index">Consultations</a> <!-- Link to consultations page -->
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-area="" asp-controller="InstallationsRequests" asp-action="Index">Installations</a> <!-- Link to installations page -->
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-area="" asp-controller="Information" asp-action="GreenEnergy">Green Energy</a> <!-- Link to green energy page -->
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" asp-area="" asp-controller="Information" asp-action="ReduceFootprint">Reduce Footprint</a> <!-- Link to reduce footprint page -->
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-area="" asp-controller="CarbonFootprintCalculators" asp-action="Index">Carbon Footprint Calculator</a> <!-- Link to calculator page -->
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" asp-area="" asp-controller="EnergyUsageTrackers" asp-action="Index">Energy Tracker</a> <!-- Link to energy tracker page -->
+                        </li>
+                    </ul>
+                    <partial name="_LoginPartial" /> <!-- Displays login or account options -->
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Page content container -->
+        <main role="main" class="pb-3">
+            @RenderBody() <!-- Renders the view-specific content here -->
+        </main>
+    </div>
+
+    <div id="accessibility-toolbar" class="collapsed">
+        <!-- Accessibility toolbar -->
+        <button id="accessibility-toggle" aria-label="Toggle Accessibility Menu">
+            <!-- Toggle button -->
+            <i class="fas fa-universal-access"></i> <!-- Accessibility icon -->
+        </button>
+
+        <div id="accessibility-options">
+            <!-- Options inside the toolbar -->
+
+            <div class="toolbar-group">
+                <!-- Font size group -->
+                <button onclick="toggleFontSizeMenu()" aria-label="Font Size Options">
+                    <!-- Opens font size menu -->
+                    <i class="fas fa-text-height"></i> <!-- Icon -->
+                </button>
+                <div id="font-size-menu" class="submenu">
+                    <!-- Font size submenu -->
+                    <button onclick="changeFontSize('increase')" aria-label="Increase Font Size">
+                        <i class="fas fa-plus"></i> <!-- Plus icon -->
+                    </button>
+                    <button onclick="changeFontSize('decrease')" aria-label="Decrease Font Size">
+                        <i class="fas fa-minus"></i> <!-- Minus icon -->
+                    </button>
+                </div>
+            </div>
+
+            <button onclick="toggleDarkMode()" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i> <!-- Button for dark mode -->
+            </button>
+
+            <button onclick="toggleHighContast()" aria-label="Toggle High Contrast Mode">
+                <i class="fas fa-sun"></i> <!-- Button for high contrast -->
+            </button>
+
+            <button onclick="speakText()" aria-label="Text to Speech">
+                <i class="fas fa-volume-up"></i> <!-- Button for text-to-speech -->
+            </button>
+        </div>
+    </div>
+
+    <footer class="custom-footer">
+        <!-- Footer area -->
+        <div class="footer-content container">
+            <!-- Container for footer content -->
+
+            <div class="footer-section">
+                <!-- Company info -->
+                <h4>Rolsa Technologies</h4>
+                <p>&copy; 2025 Rolsa Technologies. All rights reserved</p>
+            </div>
+
+            <div class="footer-section">
+                <!-- Quick links -->
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a asp-controller="Home" asp-action="Index">Home</a></li>
+                    <li><a asp-controller="ConsultationRequests" asp-action="Index">Consultations</a></li>
+                    <li><a asp-controller="InstallationsRequests" asp-action="Index">Installations</a></li>
+                    <li><a asp-controller="Information" asp-action="GreenEnergy">Green Energy</a></li>
+                    <li><a asp-controller="Information" asp-action="ReduceFootprint">Reduce Your Footprint</a></li>
+                    <li><a asp-controller="CarbonFootprintCalculators" asp-action="Index">Carbon Footprint Calculator</a></li>
+                    <li><a asp-controller="Home" asp-action="Privacy">Privacy Policy</a></li>
+                    <li><a asp-controller="Home" asp-action="Accessibilty">Accessibility</a></li>
+                    <li><a asp-controller="EnergyUsageTrackers" asp-action="Index">Energy Tracker</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+
+
+                <!-- Contact Us section -->
+                <h5>Contact Us</h5> <!-- Heading -->
+                <p>Email: contact@rolsatechnologies.com</p> <!-- Email -->
+                <p>Phone: +44 1234 567890</p> <!-- Phone -->
+            </div>
+        </div>
+    </footer>
+
+    <div id="cookie-popup" class="popup-overlay">
+        <!-- Cookie notice popup -->
+        <div class="popup-box">
+            <p>We use cookies to improve your experience on our website. By continuing to browse, you agree to our use of cookies. You can manage your preferences at any time.</p>
+            <div class="popup-buttons">
+                <button onclick="acceptCookies()">Accept All</button> <!-- Accept cookies button -->
+                <button onclick="declineCookies()">Decline All</button> <!-- Decline cookies button -->
+            </div>
+        </div>
+    </div>
+
+    <div id="terms-popup" class="popup-overlay">
+        <!-- Terms popup -->
+        <div class="popup-box">
+            <h2>Terms & Conditions</h2>
+            <div class="terms-scroll">
+                <!-- Scrollable area -->
+                <p>
+                    These Terms of Service (“Terms”) govern your use of Rolsa Technologies (“the Service”)...
+                </p>
+            </div>
+            <button onclick="acceptTerms()">Accept All</button> <!-- Accept terms button -->
+        </div>
+    </div>
+
+    <!-- JavaScript files -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script> <!-- jQuery -->
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script> <!-- Bootstrap JS -->
+    <script src="~/js/site.js" asp-append-version="true"></script> <!-- Site JS -->
+    <script src="~/js/accessibility.js"></script> <!-- Accessibility features JS -->
+
+    <script>        <!-- Script for handling cookie and terms popup -->
+               function acceptCookies() {
+                   document.getElementById('cookie-popup').style.display = 'none'; // Hide cookie popup
+                   localStorage.setItem('cookieAccepted', 'true'); // Save user choice
+                   showTermsPopup(); // Show terms popup
+               }
+
+               function declineCookies() {
+                   document.getElementById('cookie-popup').style.display = 'none'; // Hide cookie popup
+                   localStorage.setItem('cookieAccepted', 'true'); // Prevent popup reappearing
+                   showTermsPopup(); // Show terms popup
+               }
+
+               function showTermsPopup() {
+                   if (!sessionStorage.getItem('termsShown')) {
+                       document.getElementById('terms-popup').style.display = 'flex'; // Show terms popup
+                       sessionStorage.setItem('termsShown', 'true'); // Don't show again this session
+                   }
+               }
+
+               function acceptTerms() {
+                   document.getElementById('terms-popup').style.display = 'none'; // Hide terms popup
+                   localStorage.setItem('termsAccepted', 'true'); // Save user's choice
+               }
+
+               window.addEventListener("DOMContentLoaded", function () {
+                   if (!localStorage.getItem('cookieAccepted')) {
+                       setTimeout(function () {
+                           const popup = document.getElementById('cookie-popup');
+                           if (popup) popup.style.display = 'flex'; // Show popup after 3 seconds
+                       }, 3000);
+                   }
+               });
+
+               // Make functions available globally
+               window.acceptCookies = acceptCookies;
+               window.declineCookies = declineCookies;
+               window.acceptTerms = acceptTerms;
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false) <!-- Allows pages to add their own scripts -->
+</body>
+</html>

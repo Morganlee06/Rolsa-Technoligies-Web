@@ -1,0 +1,93 @@
+﻿@model IEnumerable<Rolsa_Technologies.Models.EnergyUsageTracker>
+
+@{
+    ViewData["Title"] = "Energy Usage Tracker"; // Title of the page
+}
+
+<link rel="stylesheet" href="~/css/energytracker.css" /> <!-- Link to CSS file -->
+
+<div class="hero">
+    <!-- Hero section -->
+    <h1>Calculate Your Energy Usage</h1> <!-- Hero heading -->
+    <a href="@Url.Action("Create")" class="button-style">Calculate Now</a> <!-- Link to create page -->
+</div>
+
+<div class="tracker-box">
+    <!-- Container for tracker content -->
+    <form method="get" asp-action="Index" class="date-filter">
+        <!-- Date filter form -->
+        <div>
+            <label for="from">From</label> <!-- From label -->
+            <input type="date" id="from" name="from" value="@Context.Request.Query["from"]" /> <!-- From input -->
+        </div>
+        <div>
+            <label for="to">To</label> <!-- To label -->
+            <input type="date" id="to" name="to" value="@Context.Request.Query["to"]" /> <!-- To input -->
+        </div>
+        <button type="submit" class="button-style">Filter</button> <!-- Submit button -->
+    </form>
+
+    <h2 class="chart-title">Energy Usage</h2> <!-- Chart heading -->
+    <canvas id="energyChart"></canvas> <!-- Chart canvas -->
+</div>
+
+<!-- Average Box -->
+<div class="average-box">
+    <!-- Shows the average energy usage -->
+    <h3>Average Energy Usage:</h3> <!-- Box title -->
+    <p>@(Math.Round((double)ViewBag.Average, 2))</p> <!-- Display average -->
+</div>
+
+<!-- Recommendations -->
+<div class="recommendations-box">
+    <!-- Suggestions based on usage -->
+    <h3>Recommendations</h3> <!-- Box title -->
+    <ul>
+        @foreach (var tip in ViewBag.Recommendations as List<string>) // Loop through recommendations
+        {
+            <li>@tip</li> <!-- Display each tip -->
+        }
+    </ul>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script> <!-- Chart.js library -->
+    <script>
+        // Create chart data from model
+        const chartData = @Html.Raw(Json.Serialize(Model.Select(m => new
+            {
+                date = m.DateRecorded.ToString("yyyy-MM-dd"), // Format date
+                usage = m.ElectricityUsage + m.GasUsage // Combine energy usage
+            })));
+
+        const labels = chartData.map(item => item.date); // Chart labels
+        const data = chartData.map(item => item.usage); // Chart data
+
+        // Render the line chart
+        const ctx = document.getElementById('energyChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Energy Usage', // Chart label
+                    data: data, // Data points
+                    borderColor: '#2E7D32', // Line color
+                    backgroundColor: 'rgba(46, 125, 50, 0.1)', // Fill color
+                    pointBackgroundColor: '#2E7D32', // Point color
+                    fill: true,
+                    tension: 0.4 // Curve smoothness
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: {
+                        display: true,
+                        position: 'bottom' // Legend position
+                    }
+                }
+            }
+        });
+    </script>
+}

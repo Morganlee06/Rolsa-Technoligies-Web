@@ -1,0 +1,97 @@
+﻿@model Rolsa_Technologies.Models.CarbonFootprintCalculator
+@{
+    ViewData["Title"] = "Calculate Footprint"; // Title of the page
+}
+
+<link rel="stylesheet" href="~/css/carboncalculator.css" asp-append-version="true" /> <!-- Links the CSS file -->
+
+<div class="calculator-wrapper">
+    <!-- A container for the calculator to go in -->
+    <h2>Calculate Footprint</h2> <!-- Heading on the form -->
+    @if (ViewBag.CarbonResult != null)
+    {
+        <div class="result-box">
+            <!-- Creates a container for the results box -->
+            <p>Your estimated carbon footprint is:</p> <!-- Title to tell the user what the information below is -->
+            <h3>@ViewBag.CarbonResult.ToString("0.00") kg CO₂/month</h3> <!-- The user's estimated carbon footprint -->
+        </div>
+    }
+
+    <form asp-action="Calculate" method="post">
+        <!-- The form for the user to fill out -->
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="form-group">
+            <!-- Div for the electricity usage field -->
+            <label asp-for="ElectricityUsage"></label> <!-- Heading/label of the field -->
+            <input asp-for="ElectricityUsage" class="form-control" placeholder="Electricity Usage (kWh/month)" /> <!-- Input field for the user to enter their details -->
+            <span asp-validation-for="ElectricityUsage" class="text-danger"></span> <!-- Space for error text to go in case the user makes any mistakes -->
+        </div>
+
+        <div class="form-group">
+            <!-- Div for the gas usage field -->
+            <label asp-for="GasUsage"></label> <!-- Heading/label of the field -->
+            <input asp-for="GasUsage" class="form-control" placeholder="Gas Usage (therms/month)" /> <!-- Input field for the user to enter their details -->
+            <span asp-validation-for="GasUsage" class="text-danger"></span> <!-- Space for error text to go in case the user makes any mistakes -->
+        </div>
+
+        <div class="form-group">
+            <label asp-for="MilesDriven"></label> <!-- Heading/label of the field -->
+            <input asp-for="MilesDriven" class="form-control" placeholder="Miles Driven (per month)" /> <!-- Input field for the user to enter their details -->
+            <span asp-validation-for="MilesDriven" class="text-danger"></span> <!-- Space for error text to go in case the user makes any mistakes -->
+        </div>
+
+        <div class="form-group">
+            <label asp-for="VehicleType"></label> <!-- Heading/label of the field -->
+            <select asp-for="VehicleType" class="form-control">
+                <!-- Drop down menu for the user to select their choice -->
+                <option value="">Select Vehicle Type</option> <!-- Default display when user hasn't selected any options -->
+                <option>Petrol</option> <!-- An option in the drop down menu -->
+                <option>Diesel</option> <!-- An option in the drop down menu -->
+                <option>Electric</option> <!-- An option in the drop down menu -->
+            </select>
+            <span asp-validation-for="VehicleType" class="text-danger"></span> <!-- Space for error text to go in case the user makes any mistakes -->
+        </div>
+
+        <div class="form-group">
+            <label asp-for="DietType"></label> <!-- Heading/label of the field -->
+            <select asp-for="DietType" class="form-control">
+                <!-- Drop down menu for the user to select their choice -->
+                <option value="">Select Diet Type</option> <!-- Default display when user hasn't selected any options -->
+                <option>Carnivore</option> <!-- An option in the drop down menu -->
+                <option>Vegetarian</option> <!-- An option in the drop down menu -->
+                <option>Vegan</option> <!-- An option in the drop down menu -->
+            </select>
+            <span asp-validation-for="DietType" class="text-danger"></span> <!-- Space for error text to go in case the user makes any mistakes -->
+        </div>
+
+        <div class="form-group">
+            <label asp-for="WasteGenerated"></label> <!-- Heading/label of the field -->
+            <input asp-for="WasteGenerated" class="form-control" placeholder="Waste Generated (kg/month)" /> <!-- Input field for the user to enter their details -->
+            <span asp-validation-for="WasteGenerated" class="text-danger"></span> <!-- Space for error text to go in case the user makes any mistakes -->
+        </div>
+
+        <button type="submit" class="button-style">Calculate</button> <!-- Submit Button -->
+    </form>
+
+    <a href="@Url.Action("Index", "CarbonFootprintCalculators")" class="go-back">Go Back</a> <!-- A link to go back a page for convenience -->
+</div>
+
+@if (ViewBag.Advice != null)
+{
+    <div class="advice-box">
+        <!-- Container for the advice based on the user's carbon footprint to go in -->
+        <h4>@ViewBag.AdviceHeading</h4> <!-- Heading for the section to tell the user what the information below is about -->
+        <ul>
+            @foreach (var tip in ViewBag.Advice as List<string>) // Loops through the tips and makes it a list
+            {
+                <li>@tip</li>
+                // Displays the tips
+            }
+        </ul>
+    </div>
+}
+
+@section Scripts {
+    @await Html.PartialAsync("_ValidationScriptsPartial")
+}

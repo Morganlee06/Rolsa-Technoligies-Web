@@ -1,0 +1,376 @@
+/* === Base Styles === */
+html {
+    font-size: 14px; /* Default font size */
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px; /* Larger screens use larger font size */
+    }
+}
+
+body {
+    font-family: 'Open Sans', sans-serif; /* Main font for text */
+    font-size: var(--base-font-size); /* Uses variable for global control */
+    margin-bottom: 60px; /* Space at the bottom of the page */
+    background-color: var(--background-color); /* Supports dark mode */
+    color: var(--text-color); /* Text color that adapts to mode */
+    transition: background-color 0.3s, color 0.3s; /* Smooth theme switch */
+}
+
+/* === Font Settings === */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif; /* Heading font */
+}
+
+.navbar-brand,
+.navbar-nav .nav-link,
+.btn {
+    font-family: 'Open Sans', Arial, sans-serif; /* Navbar and button font */
+}
+
+/* === CSS Variables === */
+:root {
+    --base-font-size: 16px; /* Base font size */
+    --background-color: white; /* Default background */
+    --text-color: black; /* Default text color */
+}
+
+.dark-mode {
+    --background-color: #121212; /* Dark background */
+    --text-color: white; /* Light text */
+}
+
+/* === High Contrast Mode === */
+.high-contrast {
+    background-color: black !important; /* Black background */
+    color: yellow !important; /* Yellow text */
+}
+
+/* === Logo Styling === */
+.logo {
+    width: 100px; /* Logo width */
+    height: 100px; /* Logo height */
+}
+
+/* === Navbar Styling === */
+nav.custom-navbar {
+    background-color: #2E7D32; /* Custom green background */
+}
+
+.navbar-toggler {
+    border-color: white !important; /* White border for toggle */
+}
+
+    .navbar-toggler:focus {
+        box-shadow: 0 0 0 0.25rem rgba(255, 255, 255, 0.5) !important; /* Focus outline */
+        outline: none !important; /* Removes browser default */
+    }
+
+.navbar-light .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E"); /* Custom white menu icon */
+}
+
+/* === Focus States === */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb; /* Blue highlight */
+}
+
+/* === Form Placeholders === */
+.form-floating > .form-control-plaintext::placeholder,
+.form-floating > .form-control::placeholder {
+    color: var(--bs-secondary-color); /* Lighter placeholder */
+    text-align: end; /* Right aligned */
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder,
+.form-floating > .form-control:focus::placeholder {
+    text-align: start; /* Align left on focus */
+}
+
+/* === Accessibility Toolbar === */
+#accessibility-toolbar {
+    position: fixed; /* Sticks to screen */
+    top: 30%; /* Vertical position */
+    right: 10px; /* Horizontal position */
+    background-color: #29612C; /* Green background */
+    border-radius: 12px; /* Rounded edges */
+    padding: 10px 5px; /* Inner space */
+    display: flex; /* Flex layout */
+    flex-direction: column; /* Stack buttons vertically */
+    gap: 15px; /* Space between items */
+    z-index: 1000; /* Layer on top */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow around */
+    transition: all 0.3s ease; /* Smooth open/close */
+}
+
+    #accessibility-toolbar button {
+        background: none; /* No background */
+        border: none; /* No border */
+        color: #FFF; /* White icons */
+        font-size: 24px; /* Icon size */
+        cursor: pointer; /* Pointer cursor */
+        padding: 8px; /* Button padding */
+        transition: transform 0.2s; /* Hover effect */
+    }
+
+        #accessibility-toolbar button:hover {
+            transform: scale(1.1); /* Enlarge on hover */
+        }
+
+/* === Font Size Submenu === */
+.toolbar-group {
+    position: relative; /* For submenu positioning */
+}
+
+.submenu {
+    display: none; /* Hidden by default */
+    flex-direction: column; /* Stack buttons */
+    gap: 5px; /* Space between buttons */
+    position: absolute; /* Positioned relative to group */
+    top: 50%; /* Vertical position */
+    left: -60px; /* Horizontal position */
+    background-color: #29612C; /* Match toolbar color */
+    border-radius: 8px; /* Rounded corners */
+    padding: 5px; /* Inner spacing */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); /* Soft shadow */
+}
+
+    .submenu.show {
+        display: flex; /* Show when triggered */
+    }
+
+/* === Link Styling === */
+a {
+    color: #0000EE; /* Default blue */
+}
+
+.dark-mode a {
+    color: #66B2FF; /* Lighter blue for dark mode */
+}
+
+    .dark-mode a:visited {
+        color: #B388FF; /* Visited links */
+    }
+
+a:hover,
+a:focus {
+    outline: none; /* Remove outline */
+}
+
+.dark-mode a:hover,
+.dark-mode a:focus {
+    color: #99D3FF; /* Hover color in dark mode */
+}
+
+.high-contrast a {
+    color: yellow !important; /* Yellow links */
+    text-decoration: underline; /* Underlined */
+}
+
+    .high-contrast a:visited {
+        color: #FFD700 !important; /* Gold for visited */
+    }
+
+    .high-contrast a:hover,
+    .high-contrast a:focus {
+        color: #FFFFFF !important; /* White on hover */
+        background-color: #444 !important; /* Dark background */
+        outline: 2px dashed yellow; /* Custom focus outline */
+    }
+
+/* === Toolbar Toggle === */
+#accessibility-toolbar.collapsed #accessibility-options {
+    display: none; /* Hide options if collapsed */
+}
+
+#accessibility-toggle {
+    font-size: 26px; /* Toggle icon size */
+}
+
+/* === Responsive Toolbar === */
+@media (max-width: 768px) {
+    #accessibility-toolbar {
+        top: auto; /* Reset top */
+        bottom: 20px; /* Move to bottom */
+        right: 20px; /* Align right */
+    }
+}
+
+/* === Footer === */
+.custom-footer {
+    background-color: #2E7D32; /* Footer background */
+    color: white; /* Footer text */
+    padding: 40px 20px 60px; /* Padding */
+    font-family: 'Open Sans', sans-serif; /* Font */
+}
+
+.footer-content {
+    display: flex; /* Layout */
+    justify-content: space-between; /* Spread sections */
+    flex-wrap: wrap; /* Wrap on smaller screens */
+    max-width: 1200px; /* Container width */
+    margin: auto; /* Center */
+}
+
+.footer-section {
+    flex: 1 1 250px; /* Flexible width */
+    margin: 20px; /* Space around */
+}
+
+    .footer-section h4,
+    .footer-section h5 {
+        font-family: 'Montserrat', sans-serif; /* Heading font */
+        font-weight: 700; /* Bold */
+        margin-bottom: 15px; /* Space below */
+    }
+
+    .footer-section p,
+    .footer-section li {
+        font-size: 14px; /* Small text */
+        margin: 6px 0; /* Vertical spacing */
+    }
+
+    .footer-section ul {
+        list-style: none; /* Remove bullets */
+        padding-left: 0; /* No indent */
+    }
+
+        .footer-section ul li a {
+            text-decoration: none; /* Remove underline */
+            color: white; /* White text */
+            transition: color 0.3s; /* Smooth hover */
+        }
+
+            .footer-section ul li a:hover {
+                color: #AED581; /* Green hover */
+            }
+
+/* === Social Icons === */
+.social-icons {
+    margin-bottom: 20px; /* Space below icons */
+}
+
+    .social-icons a {
+        color: white; /* Icon color */
+        margin-right: 12px; /* Space between */
+        font-size: 18px; /* Icon size */
+        transition: color 0.3s; /* Hover animation */
+    }
+
+        .social-icons a:hover {
+            color: #AED581; /* Green on hover */
+        }
+
+/* === Cookie Popup === */
+#cookie-popup {
+    position: fixed; /* Stick to bottom */
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: #1e642a; /* Deep green */
+    color: white; /* Text color */
+    padding: 30px 20px; /* Padding */
+    z-index: 9998; /* Below terms popup */
+    display: none; /* Hidden by default */
+    flex-direction: column; /* Stack text and buttons */
+    align-items: center; /* Centered content */
+    text-align: center; /* Center text */
+}
+
+    #cookie-popup p {
+        margin: 0; /* Remove default margin */
+        max-width: 800px; /* Limit width */
+        font-size: 1rem; /* Readable text */
+        line-height: 1.6; /* Line spacing */
+    }
+
+    #cookie-popup .popup-buttons {
+        display: flex; /* Button layout */
+        justify-content: center; /* Center buttons */
+        gap: 16px; /* Space between */
+        margin-top: 18px; /* Space above */
+    }
+
+        #cookie-popup .popup-buttons button {
+            background-color: #2E7D32; /* Primary green */
+            color: white; /* Button text */
+            padding: 10px 24px; /* Button padding */
+            border: none; /* No border */
+            border-radius: 12px; /* Rounded corners */
+            font-size: 1rem; /* Button text size */
+            cursor: pointer; /* Pointer on hover */
+            transition: background-color 0.3s ease; /* Smooth hover */
+        }
+
+            #cookie-popup .popup-buttons button:hover {
+                background-color: #256327; /* Darker green hover */
+            }
+
+/* === Mobile Cookie Buttons === */
+@media (max-width: 768px) {
+    #cookie-popup .popup-buttons {
+        flex-direction: column; /* Stack vertically */
+        gap: 10px; /* Space between */
+        width: 100%; /* Full width */
+    }
+
+        #cookie-popup .popup-buttons button {
+            width: 100%; /* Full button width */
+        }
+}
+
+/* === Terms Popup === */
+#terms-popup {
+    position: fixed; /* Centered */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%; /* Responsive width */
+    max-width: 420px; /* Max width */
+    background-color: #1e642a; /* Background */
+    color: white; /* Text */
+    padding: 30px; /* Padding */
+    border-radius: 16px; /* Rounded edges */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); /* Shadow */
+    z-index: 9999; /* Above everything */
+    display: none; /* Hidden by default */
+    text-align: center; /* Center content */
+}
+
+    #terms-popup h2 {
+        font-size: 1.6rem; /* Heading size */
+        margin-bottom: 20px; /* Space below */
+        font-weight: 700; /* Bold */
+    }
+
+    #terms-popup .terms-scroll {
+        background-color: #fff; /* White box */
+        color: #333; /* Text color */
+        padding: 15px; /* Inner space */
+        border-radius: 10px; /* Rounded */
+        max-height: 200px; /* Scroll area */
+        overflow-y: auto; /* Enable scroll */
+        text-align: left; /* Left align text */
+        font-size: 0.95rem; /* Slightly smaller */
+        margin-bottom: 25px; /* Space below */
+    }
+
+    #terms-popup button {
+        background-color: #2E7D32; /* Button green */
+        border: none; /* No border */
+        color: white; /* Button text */
+        padding: 12px 25px; /* Button size */
+        border-radius: 999px; /* Fully rounded */
+        font-size: 1rem; /* Text size */
+        cursor: pointer; /* Pointer cursor */
+        transition: background-color 0.3s ease; /* Hover smooth */
+    }
+
+        #terms-popup button:hover {
+            background-color: #449b48; /* Lighter green on hover */
+        }

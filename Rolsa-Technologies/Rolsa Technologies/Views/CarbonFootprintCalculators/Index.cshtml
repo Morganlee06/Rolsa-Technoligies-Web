@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Carbon Footprint Calculator"; // Title of the page
+}
+
+<!-- Link external CSS file -->
+<link rel="stylesheet" href="~/css/carboncalculator.css" asp-append-version="true" />
+
+<!-- Hero Section -->
+<div class="hero">
+    <h1>Calculate Your Carbon Footprint</h1> <!-- Main heading -->
+    <a href="@Url.Action("Calculate", "CarbonFootprintCalculators")" class="button-style">Calculate Now</a> <!-- Link to calculator -->
+</div>
+
+<!-- CTA Section -->
+<div class="cta">
+    <div class="overlay"></div> <!-- Background overlay -->
+    <div class="cta-content">
+        <h2>Book a Consultation</h2> <!-- Section heading -->
+        <p>Get expert advice on how you can save your bank account and the environment.</p> <!-- Description -->
+        <a asp-controller="ConsultationRequests" asp-action="Create" class="button-style">Get a Consultation</a> <!-- Link to booking page -->
+    </div>
+</div>

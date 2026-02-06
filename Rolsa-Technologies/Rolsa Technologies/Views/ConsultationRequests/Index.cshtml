@@ -1,0 +1,102 @@
+﻿<link rel="stylesheet" href="~/css/consultationinstallation.css" /> <!-- Link to local CSS file -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet"> <!-- Link to Google Fonts -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /> <!-- Link to Font Awesome for icons -->
+
+<!-- === Hero Section === -->
+<section class="hero"> <!-- Container for the hero section -->
+    <h1>Book a Consultation</h1> <!-- Title for the hero -->
+    <p>Easily schedule a consultation and get expert guidance on solar energy, EV charging, and smart home solutions.</p> <!-- Paragraph for the hero -->
+    <a href="@Url.Action("Create", "ConsultationRequests")" class="button-style">Book Now</a> <!-- Book now button -->
+</section>
+
+<!-- === Consultations Table === -->
+<div class="table-container"> <!-- Container for the table -->
+    <h2>Appointment Activity</h2> <!-- Heading above the table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th> <!-- Table column header -->
+                <th>First Name</th> <!-- Table column header -->
+                <th>Address</th> <!-- Table column header -->
+                <th>Date</th> <!-- Table column header -->
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Loop through each consultation item -->
+            @foreach (var item in Model) 
+            {
+                <tr>
+                    <td>@item.Product</td> <!-- Product value -->
+                    <td>@item.FirstName</td> <!-- First name value -->
+                    <td>@item.Address</td> <!-- Address value -->
+                    <td>@item.Date.ToShortDateString()</td> <!-- Date value -->
+                    <td>
+                        <a asp-action="Details" asp-route-id="@item.Id">Details</a> | <!-- Link to details -->
+                        <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> | <!-- Link to edit -->
+                        <a asp-action="Delete" asp-route-id="@item.Id">Delete</a> <!-- Link to delete -->
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<!-- === Timeline Section === -->
+<div class="timeline-wrapper"> <!-- Wrapper for timeline -->
+<section class="timeline"> <!-- Timeline container -->
+    <h2 class="text-center mb-5">Steps to Book a Consultation</h2> <!-- Section heading -->
+
+    <div class="timeline_container left"> <!-- Step 1 -->
+        <img src="/Img/RolsaTechLogo.png" alt="Logo"> <!-- Logo image -->
+        <div class="text-box">
+            <h4><strong>Step 1</strong></h4> <!-- Step title -->
+            <p>Select a convenient consultation slot that fits your schedule.</p> <!-- Step description -->
+        </div>
+    </div>
+
+    <div class="timeline_container right"> <!-- Step 2 -->
+        <img src="/Img/RolsaTechLogo.png" alt="Logo"> <!-- Logo image -->
+        <div class="text-box">
+            <h4><strong>Step 2</strong></h4> <!-- Step title -->
+            <p>Provide details about your home and energy goals so we can tailor recommendations.</p> <!-- Step description -->
+        </div>
+    </div>
+
+    <div class="timeline_container left"> <!-- Step 3 -->
+        <img src="/Img/RolsaTechLogo.png" alt="Logo"> <!-- Logo image -->
+        <div class="text-box">
+            <h4><strong>Step 3</strong></h4> <!-- Step title -->
+            <p>Receive personalized guidance and solutions for a greener, more efficient home.</p> <!-- Step description -->
+        </div>
+    </div>
+</section>
+</div>
+
+<!-- === Why Book Section === -->
+<div class="why-book"> <!-- Container for why book section -->
+    <h2>Why Book a Consultation?</h2> <!-- Section heading -->
+    <div class="card-wrapper"> <!-- Card layout -->
+
+        <div class="card"> <!-- Card 1 -->
+            <div class="card-content">
+                <i class="fas fa-user fa-2x"></i> <!-- Icon -->
+                <p class="para">Making the switch to renewable energy can be overwhelming with so many options available. We're here to help.</p> <!-- Text -->
+            </div>
+        </div>
+
+        <div class="card"> <!-- Card 2 -->
+            <div class="card-content">
+                <i class="fas fa-house fa-2x"></i> <!-- Icon -->
+                <p class="para">A consultation will help you see the real life benefits of switching to renewable energy for your specific home and situation.</p> <!-- Text -->
+            </div>
+        </div>
+
+        <div class="card"> <!-- Card 3 -->
+            <div class="card-content">
+                <i class="fas fa-sun fa-2x"></i> <!-- Icon -->
+                <p class="para">Every home is different. This is why we provide customized advice rather than a one-size-fits-all approach.</p> <!-- Text -->
+            </div>
+        </div>
+
+    </div>
+</div>

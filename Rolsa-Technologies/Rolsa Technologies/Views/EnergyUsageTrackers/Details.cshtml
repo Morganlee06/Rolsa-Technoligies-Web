@@ -1,0 +1,42 @@
+﻿@model Rolsa_Technologies.Models.EnergyUsageTracker
+
+@{
+    ViewData["Title"] = "Details"; // Title of the page
+}
+
+<h1>Details</h1> <!-- Page heading -->
+
+<div>
+    <h4>EnergyUsageTracker</h4> <!-- Subheading -->
+    <hr />
+    <dl class="row">
+        <!-- Field display layout -->
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.ElectricityUsage) <!-- Field name for electricity usage -->
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.ElectricityUsage) <!-- Field value for electricity usage -->
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.GasUsage) <!-- Field name for gas usage -->
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.GasUsage) <!-- Field value for gas usage -->
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.DateRecorded) <!-- Field name for date recorded -->
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.DateRecorded) <!-- Field value for date recorded -->
+        </dd>
+    </dl>
+</div>
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model?.Id">Edit</a> <!-- Link to edit -->
+    |
+    <a asp-action="Index">Back to List</a> <!-- Link to go back -->
+</div>

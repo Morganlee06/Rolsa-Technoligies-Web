@@ -1,0 +1,188 @@
+﻿
+body {
+    margin: 0; /* Sets page margin to 0 */
+    font-family: 'Open Sans', sans-serif; /* Sets the deafult font to Open Sans with sans-serif as a backup */
+}
+
+/* Hero Section */
+.hero {
+    width: 100vw; /* Full width of the screen */
+    height: 100vh; /* Full height of the screen */
+    display: flex; /* Use flexbox for layout */
+    flex-direction: column; /* Stack items vertically */
+    justify-content: center; /* Center items vertically */
+    align-items: center; /* Center items horizontally */
+    text-align: center; /* Center the text */
+    padding: 0 20px; /* Add space on the sides */
+    margin-left: calc(-50vw + 50%); /* Fix centering inside ASP.NET container */
+    position: relative; /* Needed for any absolute children */
+}
+
+    .hero h1 {
+        font-size: 2.5rem; /* Big bold heading */
+        font-family: 'Montserrat', sans-serif; /* Heading font */
+        font-weight: 700; /* Extra bold */
+        margin-bottom: 40px; /* Space below the heading */
+    }
+
+
+/* Button */
+.button-style {
+    background-color: #2E7D32; /* Green background */
+    color: white; /* White text */
+    font-family: inherit; /* Use the same font as the parent */
+    font-size: 17px; /* Button text size */
+    font-weight: 500; /* Medium bold text */
+    border: none; /* No border */
+    border-radius: 6px; /* Slightly rounded corners */
+    padding: 0.7em 2em; /* Space inside the button */
+    cursor: pointer; /* Show pointer on hover */
+    transition: transform 0.2s ease, background-color 0.2s ease; /* Smooth hover effects */
+    display: inline-block; /* Makes it behave like a button/link */
+    text-decoration: none; /* Remove underline from links */
+}
+
+    .button-style:hover {
+        transform: scale(1.05); /* Slight grow on hover */
+        background-color: #256327; /* Darker green on hover */
+    }
+
+
+/* CTA Section */
+.cta {
+    position: relative; /* Needed for positioning overlay */
+    width: 100vw; /* Full screen width */
+    margin-left: calc(-50vw + 50%); /* Cancels out container padding */
+    background-image: url('/Img/SolarPanelBg.png'); /* Background image */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat; /* Don’t repeat the image */
+    background-size: cover; /* Cover entire area */
+    color: white; /* White text */
+    padding: 100px 20px; /* Space inside the section */
+    text-align: center; /* Center all text */
+    overflow: hidden; /* Hide anything outside */
+}
+
+    .cta .overlay {
+        position: absolute; /* Cover entire section */
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.6); /* Dark transparent layer */
+        z-index: 1; /* Behind text but above background */
+    }
+
+    .cta .cta-content {
+        position: relative; /* Make sure it's above overlay */
+        z-index: 2; /* Show above overlay */
+        max-width: 800px; /* Limit width of content */
+        margin: 0 auto; /* Center the content */
+    }
+
+    .cta h2 {
+        font-family: 'Montserrat', sans-serif; /* Use heading font */
+        font-size: 2.3rem; /* Large heading */
+        font-weight: 700; /* Bold */
+        margin-bottom: 15px; /* Space below heading */
+    }
+
+    .cta p {
+        font-size: 1.2rem; /* Slightly larger text */
+        margin-bottom: 30px; /* Space below paragraph */
+    }
+
+
+.calculator-wrapper {
+    max-width: 450px; /* Limit how wide the form gets */
+    margin: 80px auto; /* Center it with space above and below */
+    padding: 30px; /* Add space inside the box */
+    background: white; /* White background */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); /* Soft shadow for depth */
+    border-radius: 10px; /* Rounded corners */
+    text-align: left; /* Align text and inputs to the left */
+}
+
+    .calculator-wrapper h2 {
+        font-family: 'Montserrat', sans-serif; /* Use heading font */
+        font-size: 2rem; /* Large font size */
+        font-weight: 700; /* Bold */
+        margin-bottom: 30px; /* Space below the heading */
+        text-align: center; /* Keep the title centered */
+        color: #000;
+    }
+
+    .calculator-wrapper .form-group {
+        margin-top: 20px; /* Space above each form group */
+        margin-bottom: 20px; /* Space below each form group */
+    }
+
+    .calculator-wrapper label {
+        display: block; /* Make label take up full width */
+        margin-bottom: 8px; /* Small space under label */
+        font-weight: 600; /* Slightly bold */
+        color: #333; /* Dark gray text */
+    }
+
+    .calculator-wrapper input,
+    .calculator-wrapper select {
+        width: 100%; /* Input takes full width of container */
+        padding: 10px 12px; /* Space inside input */
+        border: 1px solid #ccc; /* Light gray border */
+        border-radius: 6px; /* Rounded corners */
+        font-size: 16px; /* Clear, readable text */
+    }
+
+
+/* Result Box */
+.result-box {
+    background-color: #F1F8E9; /* Light green background */
+    border: 1px solid #AED581; /* Green border */
+    padding: 20px; /* Space inside the box */
+    margin-bottom: 30px; /* Space below the box */
+    border-radius: 8px; /* Rounded corners */
+    text-align: center; /* Center the text */
+    color: #000;
+}
+
+    .result-box h3 {
+        color: #2E7D32; /* Dark green heading text */
+        font-size: 1.8rem; /* Slightly larger font for the heading */
+        margin-top: 10px; /* Small space above the heading */
+    }
+
+
+/* Go Back Link */
+.go-back {
+    display: block; /* Makes it behave like a block element */
+    margin-top: 25px; /* Adds space above */
+    text-decoration: underline; /* Underlines the link */
+    color: black; /* Black text */
+    font-size: 16px; /* Medium font size */
+    text-align: left; /* Align text to the left */
+}
+
+/* Advice Box */
+.advice-box {
+    background-color: #E3F2FD; /* Light blue background */
+    border: 1px solid #64B5F6; /* Blue border */
+    padding: 20px; /* Space inside the box */
+    margin-top: 20px; /* Space above the box */
+    border-radius: 8px; /* Rounded corners */
+    text-align: left; /* Align content to the left */
+    color: #000;
+}
+
+    .advice-box h4 {
+        color: #1565C0; /* Darker blue for heading */
+        font-size: 1.2rem; /* Slightly larger font */
+        margin-bottom: 10px; /* Space below the heading */
+    }
+
+    .advice-box ul {
+        padding-left: 20px; /* Indent list items */
+    }
+
+    .advice-box li {
+        margin-bottom: 8px; /* Space between list items */
+    }

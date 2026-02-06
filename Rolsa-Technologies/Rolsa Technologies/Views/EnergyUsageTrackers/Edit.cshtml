@@ -1,0 +1,55 @@
+﻿@model Rolsa_Technologies.Models.EnergyUsageTracker
+
+@{
+    ViewData["Title"] = "Edit"; // Title of the page
+}
+
+<h1>Edit</h1> <!-- Page heading -->
+
+<h4>EnergyUsageTracker</h4> <!-- Subheading -->
+<hr />
+<div class="row">
+    <!-- Page layout -->
+    <div class="col-md-4">
+        <!-- Form container -->
+        <form asp-action="Edit">
+            <!-- Form to edit the entry -->
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div> <!-- Validation summary -->
+
+            <div class="form-group">
+                <!-- Electricity usage field -->
+                <label asp-for="ElectricityUsage" class="control-label"></label> <!-- Field name -->
+                <input asp-for="ElectricityUsage" class="form-control" /> <!-- Field value -->
+                <span asp-validation-for="ElectricityUsage" class="text-danger"></span> <!-- Error message -->
+            </div>
+
+            <div class="form-group">
+                <!-- Gas usage field -->
+                <label asp-for="GasUsage" class="control-label"></label> <!-- Field name -->
+                <input asp-for="GasUsage" class="form-control" /> <!-- Field value -->
+                <span asp-validation-for="GasUsage" class="text-danger"></span> <!-- Error message -->
+            </div>
+
+            <div class="form-group">
+                <!-- Date recorded field -->
+                <label asp-for="DateRecorded" class="control-label"></label> <!-- Field name -->
+                <input asp-for="DateRecorded" class="form-control" /> <!-- Field value -->
+                <span asp-validation-for="DateRecorded" class="text-danger"></span> <!-- Error message -->
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" /> <!-- Save button -->
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a> <!-- Link to go back -->
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    } <!-- Validation scripts -->
+}

@@ -1,0 +1,319 @@
+﻿/* === Hero Section === */
+.hero {
+    display: flex; /* Layout with flexbox */
+    justify-content: space-between; /* Space between content */
+    align-items: center; /* Vertically center content */
+    padding: 80px 40px; /* Inner spacing */
+    max-width: 1200px; /* Limit total width */
+    margin: 0 auto; /* Center container */
+    gap: 40px; /* Space between items */
+    flex-wrap: wrap; /* Wrap on smaller screens */
+    flex-direction: row; /* Row layout */
+}
+
+.hero-left,
+.hero-right {
+    flex: 1 1 300px; /* Responsive size */
+    min-width: 300px; /* Minimum width */
+}
+
+    .hero-right img {
+        max-width: 100%; /* Responsive image */
+        height: auto; /* Maintain aspect ratio */
+        display: block; /* Remove inline spacing */
+    }
+
+.hero h1 {
+    font-size: 2.5rem; /* Large heading */
+    font-family: 'Montserrat', sans-serif; /* Heading font */
+    font-weight: 700; /* Bold text */
+    margin-bottom: 20px; /* Space below */
+}
+
+.hero p {
+    font-size: 1.2rem; /* Paragraph size */
+    margin-bottom: 25px; /* Space below */
+    max-width: 600px; /* Limit width */
+}
+
+/* === Call To Action Section === */
+.cta {
+    position: relative; /* For overlay */
+    width: 100vw; /* Full viewport width */
+    margin-left: calc(-50vw + 50%); /* Stretch edge to edge */
+    background-image: url('/Img/SolarPanelBg.png'); /* Background image */
+    background-position: center; /* Centered image */
+    background-repeat: no-repeat; /* Prevent repeat */
+    background-size: cover; /* Cover area */
+    color: white; /* White text */
+    padding: 100px 20px; /* Inner spacing */
+    text-align: center; /* Centered text */
+    overflow: hidden; /* Hide excess */
+}
+
+    .cta .overlay {
+        position: absolute; /* Positioned over the CTA background */
+        top: 0; /* Aligns to the top of the container */
+        left: 0; /* Aligns to the left of the container */
+        height: 100%; /* Fills full height of container */
+        width: 100%; /* Fills full width of container */
+        background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent black overlay */
+        z-index: 1; /* Sits below the CTA content but above the background */
+    }
+
+
+.cta-content {
+    position: relative; /* On top of overlay */
+    z-index: 2; /* Above overlay */
+    max-width: 800px; /* Limit width */
+    margin: 0 auto; /* Center */
+}
+
+.cta h2 {
+    font-size: 2.3rem; /* Heading size */
+    margin-bottom: 15px; /* Space below */
+}
+
+.cta p {
+    font-size: 1.2rem; /* Paragraph size */
+    margin-bottom: 30px; /* Space below */
+}
+
+/* === Button Style === */
+.button-style {
+    background-color: #2E7D32; /* Green background */
+    color: white; /* White text */
+    font-size: 1.06rem; /* Text size */
+    padding: 0.7em 2em; /* Padding inside button */
+    border: none; /* No border */
+    border-radius: 6px; /* Rounded corners */
+    text-decoration: none; /* No underline */
+    transition: all 0.2s ease; /* Smooth hover */
+}
+
+    .button-style:hover {
+        background-color: #256327; /* Darker green on hover */
+        transform: scale(1.05); /* Slight zoom effect */
+    }
+
+/* === Why Book Section === */
+.why-book {
+    padding: 60px 20px; /* Inner space */
+    text-align: center; /* Centered content */
+}
+
+    .why-book h2 {
+        font-family: 'Montserrat', sans-serif; /* Heading font */
+        font-size: 2.2rem; /* Heading size */
+        margin-bottom: 40px; /* Space below */
+    }
+
+/* === Card Layout === */
+.card-wrapper {
+    display: flex; /* Flex layout */
+    flex-wrap: wrap; /* Wrap on small screens */
+    justify-content: center; /* Center items */
+    align-items: stretch; /* Stretch height */
+    gap: 30px; /* Space between cards */
+    margin-top: 30px; /* Space above */
+}
+
+.card {
+    position: relative; /* For pseudo elements */
+    display: flex; /* Flex layout */
+    align-items: center; /* Center content */
+    justify-content: center; /* Center content */
+    margin: 30px; /* Margin around card */
+    width: 320px; /* Fixed width */
+    height: 100%; /* Full height */
+    border-radius: 24px; /* Rounded corners */
+    line-height: 1.6; /* Text spacing */
+    transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1); /* Smooth transition */
+    background: transparent; /* Transparent base */
+    box-shadow: none; /* No shadow */
+    border: none; /* No border */
+}
+
+.card-content {
+    display: flex; /* Flex layout */
+    flex-direction: column; /* Stack items */
+    align-items: flex-start; /* Align left */
+    text-align: left; /* Align text */
+    gap: 24px; /* Space between items */
+    padding: 36px; /* Inner padding */
+    border-radius: 22px; /* Rounded corners */
+    color: #ffffff; /* White text */
+    background: #2E7D32; /* Green background */
+    transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1); /* Animation */
+    position: relative; /* For overlay layers */
+}
+
+    .card-content::before,
+    .card-content::after {
+        position: absolute; /* Position behind card */
+        content: ""; /* Empty element */
+        transform: translate(-50%); /* Center */
+        border-radius: inherit; /* Match card shape */
+        transition: all 0.48s cubic-bezier(0.23, 1, 0.32, 1); /* Smooth transition */
+    }
+
+    .card-content::before {
+        top: -4%; /* Positions just above the card */
+        left: 50%; /* Centers it horizontally */
+        width: 90%; /* Slightly smaller than the card */
+        height: 90%; /* Slightly shorter than the card */
+        background: #2E7D32; /* Green background layer */
+        opacity: 0.5; /* Semi-transparent look */
+        z-index: -1; /* Sits behind the main content */
+        transform-origin: bottom; /* Rotation starts from the bottom */
+    }
+
+
+    .card-content::after {
+        top: -8%; /* Pushes the shape further above the card */
+        left: 50%; /* Centers it horizontally */
+        width: 80%; /* Makes it slightly smaller than the card */
+        height: 80%; /* Sets the height smaller than the card */
+        background: #2E7D32; /* Faint green background */
+        opacity: 0.25; /* Makes it more transparent */
+        z-index: -2; /* Places it behind everything */
+        transform-origin: bottom; /* Animation will rotate from the bottom */
+    }
+
+
+    .card-content svg {
+        width: 48px; /* Icon size */
+        height: 48px;
+    }
+
+    .card-content .para {
+        z-index: 1; /* Ensure text on top */
+        font-size: 1rem; /* Scalable text */
+    }
+
+/* === Card Hover Effect === */
+.card:hover {
+    transform: translateY(-16px); /* Raise card */
+}
+
+    .card:hover .card-content::before {
+        rotate: -8deg; /* Tilt effect */
+        top: 0; /* Sets position to top of container */
+        width: 100%; /* Sets width to 100% */
+        height: 100%; /* Sets height to 100% */
+    }
+
+    .card:hover .card-content::after {
+        rotate: 8deg; /* Rotates card 8 degrees */
+        top: 0; /* Sets position to top of container */
+        width: 100%; /* Sets width to 100% */
+        height: 100%; /* Sets height to 100% */
+    }
+
+/* === Accordion Section === */
+.why-us-container {
+    padding: 60px 20px; /* Spacing */
+    text-align: center; /* Centered content */
+}
+
+.accordion-box {
+    display: flex; /* Layout */
+    max-width: 1000px; /* Limit size */
+    margin: auto; /* Center */
+    background: #f8f8f8; /* Light background */
+    border-radius: 12px; /* Rounded edges */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Shadow */
+    overflow: hidden; /* Clean edges */
+    flex-wrap: wrap; /* Wrap on small screens */
+}
+
+.accordion-menu {
+    background-color: #2E7D32; /* Green background */
+    display: flex;
+    flex-direction: column; /* Stack vertically */
+    flex: 1 1 200px; /* Responsive width */
+}
+
+.accordion-tab {
+    background: transparent; /* Clear background */
+    color: white; /* White text */
+    padding: 20px; /* Spacing */
+    border: none; /* No border */
+    text-align: left; /* Align left */
+    font-size: 1rem; /* Text size */
+    cursor: pointer; /* Pointer on hover */
+    transition: background 0.3s ease; /* Smooth background change */
+}
+
+    .accordion-tab.active {
+        background-color: #256327; /* Active tab color */
+    }
+
+.accordion-content {
+    background-color: white; /* Content background */
+    flex: 2 1 300px; /* Main content size */
+    padding: 30px; /* Padding */
+    font-size: 1rem; /* Text size */
+    color: #333; /* Text color */
+}
+
+.accordion-panel {
+    display: none; /* Hidden by default */
+}
+
+    .accordion-panel.active {
+        display: block; /* Show when active */
+    }
+
+/* === Review Section === */
+.review-section {
+    padding: 60px 20px; /* Space around */
+    display: flex; /* Flex layout */
+    flex-wrap: wrap; /* Wrap on smaller screens */
+    justify-content: center; /* Center content */
+    gap: 30px; /* Space between */
+}
+
+.review-box {
+    background-color: white; /* Card background */
+    padding: 20px; /* Inner space */
+    border-radius: 10px; /* Rounded edges */
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    max-width: 300px; /* Limit width */
+    flex: 1 1 250px; /* Responsive size */
+    text-align: left; /* Align text left */
+    color: #000; /* Text color */
+}
+
+    .review-box strong {
+        display: block; /* New line */
+        margin-bottom: 10px; /* Space below */
+        color: #000; /* Strong text color */
+    }
+
+    .review-box .stars {
+        color: #2E7D32; /* Green stars */
+        font-size: 1.2rem; /* Size of stars */
+        margin-top: 10px; /* Space above */
+    }
+
+/* === Responsive Layout === */
+@media screen and (max-width: 768px) {
+    .hero-section {
+        flex-direction: column; /* Stack content */
+        text-align: center; /* Center text */
+    }
+
+    .accordion-box {
+        flex-direction: column; /* Stack accordion */
+    }
+
+    .accordion-menu,
+    .accordion-content {
+        flex: 1 1 100%; /* Full width */
+    }
+
+    .card-wrapper {
+        flex-direction: column; /* Stack cards */
+    }
+}

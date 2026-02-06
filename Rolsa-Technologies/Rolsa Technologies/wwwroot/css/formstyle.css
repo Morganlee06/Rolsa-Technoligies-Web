@@ -1,0 +1,74 @@
+﻿/* Scoped Styles for Create Consultation Form */
+.consultation-create-form {
+    max-width: 500px; /* Sets max width of the form */
+    margin: 60px auto; /* Adds vertical margin and centers horizontally */
+    padding: 40px; /* Adds padding inside the form */
+    background-color: #ffffff; /* Sets background to white */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Adds subtle shadow */
+    border-radius: 12px; /* Rounds the corners */
+    font-family: 'Open Sans', sans-serif; /* Sets font to Open Sans */
+}
+
+    .consultation-create-form h1 {
+        text-align: center; /* Centers heading text */
+        font-family: 'Montserrat', sans-serif; /* Uses Montserrat for heading */
+        font-size: 2rem; /* Sets font size */
+        margin-bottom: 30px; /* Adds space below heading */
+        font-weight: 700; /* Makes heading bold */
+        color: #424242; /* Sets heading color */
+    }
+
+    .consultation-create-form .form-group {
+        margin-bottom: 20px; /* Adds space below each input group */
+        text-align: left; /* Aligns text to the left */
+        color: #000; /* Sets text color to black */
+    }
+
+    .consultation-create-form .form-control {
+        width: 100%; /* Makes input take full width */
+        padding: 10px 12px; /* Adds padding inside input */
+        font-size: 16px; /* Sets font size */
+        border: 1px solid #ccc; /* Adds border to input */
+        border-radius: 6px; /* Rounds input corners */
+        box-sizing: border-box; /* Includes padding in total width */
+        transition: border 0.2s ease; /* Smooth border transition */
+    }
+
+        .consultation-create-form .form-control:focus {
+            border-color: #2E7D32; /* Changes border color on focus */
+            outline: none; /* Removes default outline */
+        }
+
+    .consultation-create-form .text-danger {
+        font-size: 14px; /* Sets smaller font size */
+        color: #d32f2f; /* Sets error color */
+        display: block; /* Displays block for spacing */
+        margin-top: 5px; /* Adds space above the error message */
+    }
+
+    .consultation-create-form .button-style {
+        background-color: #2E7D32; /* Sets button background to green */
+        color: white; /* Sets text color to white */
+        font-size: 16px; /* Sets font size */
+        font-weight: 600; /* Makes text semi-bold */
+        border: none; /* Removes border */
+        border-radius: 6px; /* Rounds button corners */
+        padding: 10px 20px; /* Adds padding inside button */
+        cursor: pointer; /* Shows pointer on hover */
+        transition: background-color 0.3s ease, transform 0.2s ease; /* Adds smooth transitions */
+        display: inline-block; /* Makes button inline with block behavior */
+        width: 100%; /* Makes button full width */
+        margin-top: 10px; /* Adds margin above button */
+    }
+
+        .consultation-create-form .button-style:hover {
+            background-color: #256327; /* Changes color on hover */
+            transform: scale(1.02); /* Slightly enlarges on hover */
+        }
+
+    .consultation-create-form .back-link {
+        display: inline-block; /* Displays inline with block styling */
+        margin-top: 20px; /* Adds space above link */
+        text-align: left; /* Aligns text left */
+        color: black; /* Sets text color to black */
+        text-decoration: underline; /* Underlines the text */

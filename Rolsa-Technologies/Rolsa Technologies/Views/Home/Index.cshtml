@@ -1,0 +1,155 @@
+﻿@{
+    ViewData["Title"] = "Home"; // Sets the title of the page
+}
+
+<link rel="stylesheet" href="~/css/homepage.css" /> <!-- Link to homepage CSS -->
+<link rel="stylesheet" href="~/css/accessibilty.css" /> <!-- Link to accessibility CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" /> <!-- Link to font awesome icons -->
+<!-- === Hero Section === -->
+<div class="hero">
+    <!-- Hero container -->
+    <div class="hero-left">
+        <!-- Left side of hero -->
+        <h1>A Greener Future with Smart Energy Solutions</h1> <!-- Heading -->
+        <p>
+            Explore sustainable technologies, reduce your carbon footprint, and take control of your energy with our
+            expert-led solar, EV charging, and smart home solutions.
+        </p> <!-- Description text -->
+        <a asp-controller="ConsultationRequests" asp-action="Create" class="button-style">Get a Consultation</a> <!-- Button to book a consultation -->
+    </div>
+    <div class="hero-right">
+        <!-- Right side of hero -->
+        <img src="~/Img/Sustanibleenegryillustration.png" alt="Sustainable energy illustration"> <!-- Hero image -->
+    </div>
+</div>
+
+<!-- === Book a Consultation (CTA) === -->
+<div class="cta">
+    <!-- Call to action container -->
+    <div class="overlay"></div> <!-- Dark overlay for background -->
+    <div class="cta-content">
+        <!-- Content box inside CTA -->
+        <h2>Book a Consultation</h2> <!-- CTA heading -->
+        <p>Get expert advice on how you can save your bank account and the environment.</p> <!-- CTA text -->
+        <a asp-controller="ConsultationRequests" asp-action="Create" class="button-style">Get a Consultation</a> <!-- CTA button -->
+    </div>
+</div>
+
+<!-- === Our Process Section === -->
+<div class="why-book">
+    <!-- Section heading and container -->
+    <h2>Our Process</h2> <!-- Section title -->
+    <div class="card-wrapper">
+        <!-- Cards container -->
+        <div class="card">
+            <!-- Single card -->
+            <div class="card-content">
+                <i class="fas fa-comments fa-2x"></i> <!-- Icon -->
+                <p class="para">Get expert advice tailored to your home and energy needs. Our specialists will guide you in making the best decisions for a more efficient, sustainable future. Start your consultation today!</p> <!-- Card description -->
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <i class="fas fa-box-open fa-2x"></i> <!-- Icon -->
+                <p class="para">Once you've chosen your products, schedule a professional installation at your convenience. Our certified technicians ensure a seamless setup, so you can start saving energy!</p> <!-- Card description -->
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-content">
+                <i class="fas fa-check-circle fa-2x"></i> <!-- Icon -->
+                <p class="para">After installation, we’ll confirm everything is running smoothly and offer ongoing support to help you maximize your energy savings and system performance.</p> <!-- Card description -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- === Why Us Accordion Section === -->
+<div class="why-us-container">
+    <!-- Main accordion container -->
+    <h2 class="why-book">Why Us?</h2> <!-- Section title -->
+    <div class="accordion-box">
+        <!-- Wrapper for menu and content -->
+        <div class="accordion-menu">
+            <!-- Tab buttons -->
+            <button class="accordion-tab active" data-tab="tab1">Expert Guidance & Tailored Solutions</button>
+            <button class="accordion-tab" data-tab="tab2">Lower Your Energy Bills</button>
+            <button class="accordion-tab" data-tab="tab3">Experienced Green Experts</button>
+            <button class="accordion-tab" data-tab="tab4">Trusted & Reliable Service</button>
+        </div>
+        <div class="accordion-content">
+            <!-- Tab content container -->
+            <div id="tab1" class="accordion-panel active">
+                <!-- Panel 1 -->
+                Navigating the world of renewable energy can be overwhelming, but our team of experts is here to help.
+                We don’t offer one-size-fits-all advice—we assess your home, energy usage, and personal goals to recommend
+                solutions that actually work for you. From solar panels to smart home integrations, our goal is to help
+                you make confident and informed decisions.
+            </div>
+            <div id="tab2" class="accordion-panel">
+                <!-- Panel 2 -->
+                Switching to renewable energy isn’t just good for the planet—it’s smart for your wallet too.
+                Our consultations are designed to identify areas where you can reduce waste, boost efficiency,
+                and ultimately save money on your monthly utility bills. With the right setup, your investment
+                in green energy can pay for itself faster than you think.
+            </div>
+            <div id="tab3" class="accordion-panel">
+                <!-- Panel 3 -->
+                We’re not just passionate about sustainability—we’re professionals with hands-on experience in
+                solar, EV charging, and energy optimization. Our certified specialists stay up-to-date with the
+                latest technologies and regulations to make sure you're getting the best, safest, and most
+                efficient service every time.
+            </div>
+            <div id="tab4" class="accordion-panel">
+                <!-- Panel 4 -->
+                At Rolsa Technologies, we pride ourselves on our reputation. Our customers trust us because we’re
+                reliable, honest, and always on time. From your first consultation to post-installation support,
+                we’re here to make sure everything runs smoothly. No surprises. Just results you can count on.
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- === Reviews Section === -->
+<div class="review-section">
+    <!-- Customer reviews section -->
+    <div class="review-box">
+        <strong>Amelia Rose</strong> <!-- Name -->
+        <p>The team was super helpful and explained everything clearly...</p> <!-- Feedback -->
+        <div class="stars">★★★★★</div> <!-- Star rating -->
+    </div>
+    <div class="review-box">
+        <strong>Lucas White</strong> <!-- Name -->
+        <p>Booking was smooth and the installation was done professionally...</p> <!-- Feedback -->
+        <div class="stars">★★★★★</div> <!-- Star rating -->
+    </div>
+    <div class="review-box">
+        <strong>Sophia Bennett</strong> <!-- Name -->
+        <p>They made the entire process stress-free and even followed up...</p> <!-- Feedback -->
+        <div class="stars">★★★★★</div> <!-- Star rating -->
+    </div>
+    <div class="review-box">
+        <strong>Ethan Brooks</strong> <!-- Name -->
+        <p>Exceptional service from start to finish...</p> <!-- Feedback -->
+        <div class="stars">★★★★★</div> <!-- Star rating -->
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Accordion JavaScript
+        const tabs = document.querySelectorAll('.accordion-tab'); // All tab buttons
+        const panels = document.querySelectorAll('.accordion-panel'); // All content panels
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active')); // Remove active class from all tabs
+                panels.forEach(p => p.classList.remove('active')); // Hide all panels
+
+                tab.classList.add('active'); // Add active class to clicked tab
+                document.getElementById(tab.dataset.tab).classList.add('active'); // Show corresponding panel
+            });
+        });
+    </script>
+}

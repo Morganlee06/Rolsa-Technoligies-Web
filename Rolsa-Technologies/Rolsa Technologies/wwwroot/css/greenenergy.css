@@ -1,0 +1,81 @@
+﻿body {
+    font-family: 'Open Sans', sans-serif; /* Set deaful font which will be used for body text */
+    background-color: white; /* Set background color of page */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif; /* Set font for all headings */
+}
+
+.hero-banner {
+    background-color: #2E7D32; /* Hero banner background */
+    color: white; /* Set text color inside banner */
+    padding: 60px 20px; /* Padding inside banner */
+    text-align: center; /* Center text */
+    margin-top: 100px; /* Space above banner */
+    margin-bottom: 70px; /* Space below banner */
+    width: 100vw; /* Uses the full viewport width */
+    position: relative; /* Needed for offset centering trick */
+    left: 50%; /* Shift to center */
+    right: 50%; /* Shift to center */
+    margin-left: -50vw; /* Pull left half of viewport */
+    margin-right: -50vw; /* Pull right half of viewport */
+    box-sizing: border-box; /* Include padding in width */
+    z-index: 1; /* Ensure it stays on top */
+}
+
+.quick-links {
+    margin: 40px auto 20px auto; /* Centers top and side and adds spacing to the bottom */
+    max-width: 900px; /* Limits the width to 900px */
+    padding: 0 20px; /* Adds space/padding horizontally */
+}
+
+    .quick-links ul {
+        list-style-type: disc; /* Adds bullet ponts */
+        horizontally; /* Indents the list */
+        padding-left: 20px; /* Add padding horizontally */
+    }
+
+    .quick-links a {
+        color: black; /* Sets the link color to black */
+        text-decoration: underline; /* Underlines links */
+    }
+
+.section {
+    max-width: 900px; /* Limits the width to 900px */
+    margin: 40px auto; /* Centers section with spaceing */
+    padding: 0 20px;
+}
+
+    .section h2 {
+        color: #2E7D32; /* Sets text color to green */
+        margin-bottom: 10px; /* Adds a margin / spaceing to bottom */
+    }
+
+    .section .summary {
+        margin-bottom: 20px; /* Adds margin / spaceing to bottom */
+    }
+
+    .section img.section-image {
+        max-width: 100%; /* Sets max width to 100% image cant overflow off the screen */
+        max-height: 500px; /* Sets the images max height to 500px */
+        width: auto; /* Auto width */
+        height: auto; /* Auto height */
+        display: block; /* Removes any inline spaceing */
+        margin: 20px auto; /* Centers with spaceing */
+        object-fit: cover; /* maintain ratio and crop */
+    }
+
+
+    .section h3 {
+        font-weight: bold; /* Makes text bold */
+        margin-top: 20px; /* Adds spaceing to the top */
+    }
+
+    .section ul {
+        padding-left: 20px; /* Indents the list */
+    }
+
+html {
+    scroll-behavior: smooth; /* Creates a smooth scrool animation */
+}

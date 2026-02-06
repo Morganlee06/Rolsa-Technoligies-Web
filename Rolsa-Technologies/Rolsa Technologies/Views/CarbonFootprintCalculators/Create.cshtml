@@ -1,0 +1,77 @@
+﻿@model Rolsa_Technologies.Models.CarbonFootprintCalculator
+
+@{
+    ViewData["Title"] = "Create"; // Sets the page title
+}
+
+<h1>Create</h1> <!-- Main heading for the page -->
+
+<h4>CarbonFootprintCalculator</h4> <!-- Subheading indicating the model being created -->
+<hr />
+<div class="row">
+    <!-- Bootstrap row for layout -->
+    <div class="col-md-4">
+        <!-- Bootstrap column to size the form -->
+        <form asp-action="Create">
+            <!-- Form posts to the 'Create' action -->
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div> <!-- Shows validation messages -->
+
+            <div class="form-group">
+                <!-- Group for electricity usage input -->
+                <label asp-for="ElectricityUsage" class="control-label"></label> <!-- Heading/Label for electricity usage -->
+                <input asp-for="ElectricityUsage" class="form-control" /> <!-- Input field for electricity usage -->
+                <span asp-validation-for="ElectricityUsage" class="text-danger"></span> <!-- Validation message -->
+            </div>
+
+            <div class="form-group">
+                <!-- Group for gas usage input -->
+                <label asp-for="GasUsage" class="control-label"></label> <!-- Heading/Label for gas usage -->
+                <input asp-for="GasUsage" class="form-control" /> <!-- Input field for gas usage -->
+                <span asp-validation-for="GasUsage" class="text-danger"></span> <!-- Validation message -->
+            </div>
+
+            <div class="form-group">
+                <!-- Group for miles driven input -->
+                <label asp-for="MilesDriven" class="control-label"></label> <!-- Heading/Label for miles driven -->
+                <input asp-for="MilesDriven" class="form-control" /> <!-- Input field for miles driven -->
+                <span asp-validation-for="MilesDriven" class="text-danger"></span> <!-- Validation message -->
+            </div>
+
+            <div class="form-group">
+                <!-- Group for vehicle type input -->
+                <label asp-for="VehicleType" class="control-label"></label> <!-- Heading/Label for vehicle type -->
+                <input asp-for="VehicleType" class="form-control" /> <!-- Input field for vehicle type -->
+                <span asp-validation-for="VehicleType" class="text-danger"></span> <!-- Validation message -->
+            </div>
+
+            <div class="form-group">
+                <!-- Group for diet type input -->
+                <label asp-for="DietType" class="control-label"></label> <!-- Heading/Label for diet type -->
+                <input asp-for="DietType" class="form-control" /> <!-- Input field for diet type -->
+                <span asp-validation-for="DietType" class="text-danger"></span> <!-- Validation message -->
+            </div>
+
+            <div class="form-group">
+                <!-- Group for waste generated input -->
+                <label asp-for="WasteGenerated" class="control-label"></label> <!-- Heading/Label for waste generated -->
+                <input asp-for="WasteGenerated" class="form-control" /> <!-- Input field for waste generated -->
+                <span asp-validation-for="WasteGenerated" class="text-danger"></span> <!-- Validation message -->
+            </div>
+
+            <div class="form-group">
+                <!-- Submit button -->
+                <input type="submit" value="Create" class="btn btn-primary" /> <!-- Submits the form -->
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a> <!-- Link to return to the list page -->
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    } <!-- Adds validation scripts -->
+}
